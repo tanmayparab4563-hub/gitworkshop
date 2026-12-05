@@ -1,2 +1,2 @@
 # gitworkshop
-Repository showcasing git projects/Practices
+Repository showcasing git projects/Practices.
